@@ -3,7 +3,7 @@ class Node:
     # Constructor
         def __init__(self, data=None):
                 self.data = data
-                        self.next = None
+                     self.next = None
 
                         # Testear nuestra clase nodo
                         node_01 = Node("eggs")
